@@ -8,7 +8,7 @@ Architecture &amp; technical specification for BizBot Hinglish Voice AI — an o
 >
 > *Repository Policy: Specification and architectural reference only. Production source code, carrier SIP credentials, and client CRM tokens reside in client-owned private repositories.*
 
-![BizBot Hinglish Voice AI & WhatsApp Lead Closer Preview](/bizbot.png)
+![BizBot Hinglish Voice AI & WhatsApp Lead Closer Preview](/biz.png)
 
 **Official Product Page & Pilot Reference:** [DeveloperBee — BizBot Voice & WhatsApp](https://developerbee.online/projects/bizbot) | **Studio:** [DeveloperBee](https://developerbee.online) | **Maintainer:** [Sharvil More (@IamTc4)](https://github.com/IamTc4)
 
